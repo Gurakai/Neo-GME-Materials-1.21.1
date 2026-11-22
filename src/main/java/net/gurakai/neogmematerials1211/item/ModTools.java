@@ -19,7 +19,6 @@ public class ModTools {
                     .durability(32)
             )));
 
-        //Bows
 
     //Bows
 
@@ -33,7 +32,22 @@ public class ModTools {
 
     //Flint and Steel Alternatives
 
-    //
+    public static final DeferredItem<Item> FIRE_STARTER_ADVANCED = addToItems(ITEMS.register("fire_starter_advanced",
+            () -> new FlintAndSteelItem(new Item.Properties()
+                    .durability(512)
+                    .rarity(Rarity.UNCOMMON)
+            )));
+
+    public static final DeferredItem<Item> FIRE_STARTER_ADVANCED_SUBASSEMBLY = addToItems(ITEMS.register("fire_starter_advanced_subassembly",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.UNCOMMON)
+            )));
+
+    public static final DeferredItem<Item> FIRE_STARTER_PRIMITIVE = addToItems(ITEMS.register("fire_starter_primitive",
+            () -> new FlintAndSteelItem(new Item.Properties()
+                    .durability(4)
+                    .rarity(Rarity.UNCOMMON)
+            )));
 
     public static void register(IEventBus eventBus) {ITEMS.register(eventBus);}
 
