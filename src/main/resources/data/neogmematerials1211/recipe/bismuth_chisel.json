@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " B ",
+    "A  "
+  ],
+  "key": {
+    "A": {
+      "tag": "c:rods/wooden"
+    },
+    "B": {
+      "item": "neogmematerials1211:bismuth"
+    }
+  },
+  "result": {
+    "id": "neogmematerials1211:bismuth_chisel"
+  }
+}

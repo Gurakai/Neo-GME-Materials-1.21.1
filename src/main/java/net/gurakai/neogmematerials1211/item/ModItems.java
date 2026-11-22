@@ -2,6 +2,7 @@ package net.gurakai.neogmematerials1211.item;
 
 import net.gurakai.neogmematerials1211.NeoGMEMaterials;
 import net.gurakai.neogmematerials1211.block.ModBlocks;
+import net.gurakai.neogmematerials1211.item.custom.ChiselItem;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
@@ -18,7 +19,47 @@ public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(NeoGMEMaterials.MOD_ID);
 
 
-    //food
+    //Bismuth
+
+    public static final DeferredItem<Item> BISMUTH = addToItems(ITEMS.register("bismuth",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.UNCOMMON)
+            )));
+
+    public static final DeferredItem<Item> BISMUTH_RAW = addToItems(ITEMS.register("bismuth_raw",
+            () -> new Item(new Item.Properties())));
+
+
+    //Blends - Amalgams
+
+    public static final DeferredItem<Item> CERNICIUM_AMALGAM = addToItems(ITEMS.register("cernicium_amalgam",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.UNCOMMON)
+            )));
+
+    public static final DeferredItem<Item> PLATINUM_HYDRODISULFIDE = addToItems(ITEMS.register("platinum_hydrodisulfide",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.RARE)
+            )));
+
+    public static final DeferredItem<Item> GLOWVARIUM_AMALGAM = addToItems(ITEMS.register("glowvarium_amalgam",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.RARE)
+            )));
+
+    //Tools
+
+    //Chisels
+
+//    public static final DeferredItem<Item> BISMUTH_CHISEL = addToItems(ITEMS.register("bismuth_chisel",
+//            () -> new ChiselItem(new Item.Properties()
+//                    .durability(32)
+//            )));
+
+
+
+
+    //Food
 
     public static final DeferredItem<Item> GURALLOY_APPLE = addToItems(ITEMS.register("guralloy_apple",
             () -> new Item(new Item.Properties()
@@ -31,7 +72,7 @@ public class ModItems {
             )));
 
 
-    //foodblocks
+    //Foodblocks
 
     public static final DeferredItem<BlockItem> THE_RAREST_STEAK_BLOCK = addToItems(ITEMS.register("the_rarest_steak_block",
             () -> new BlockItem(ModBlocks.THE_RAREST_STEAK_BLOCK.get(),
@@ -44,17 +85,6 @@ public class ModItems {
                                     .effect(() -> new MobEffectInstance(MobEffects.HUNGER, 100,2),0.05f)
                                     .build())
             )));
-
-
-    //BISMUTH
-
-    public static final DeferredItem<Item> BISMUTH = addToItems(ITEMS.register("bismuth",
-            () -> new Item(new Item.Properties()
-                    .rarity(Rarity.UNCOMMON)
-            )));
-
-    public static final DeferredItem<Item> BISMUTH_RAW = addToItems(ITEMS.register("bismuth_raw",
-            () -> new Item(new Item.Properties())));
 
 
     //Guralloy
@@ -93,6 +123,24 @@ public class ModItems {
             )));
 
 
+    //Luminium
+
+    public static final DeferredItem<Item> LUMINIUM_INGOT = addToItems(ITEMS.register("luminium_ingot",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.EPIC)
+            )));
+
+    public static final DeferredItem<Item> LUMINIUM_NUGGET = addToItems(ITEMS.register("luminium_nugget",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.EPIC)
+            )));
+
+    public static final DeferredItem<Item> LUMINIUM_AMALGAM = addToItems(ITEMS.register("luminium_amalgam",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.EPIC)
+            )));
+
+
     //Nickel
 
     public static final DeferredItem<Item> NICKEL_INGOT = addToItems(ITEMS.register("nickel_ingot",
@@ -110,40 +158,8 @@ public class ModItems {
                     .rarity(Rarity.COMMON)
             )));
 
-
-    //Silver
-
-    public static final DeferredItem<Item> SILVER_INGOT = addToItems(ITEMS.register("silver_ingot",
+    public static final  DeferredItem<Item> NICKEL_RAW = addToItems(ITEMS.register("nickel_raw",
             () -> new Item(new Item.Properties()
-                    .rarity(Rarity.COMMON)
-            )));
-
-    public static final DeferredItem<Item> SILVER_NUGGET = addToItems(ITEMS.register("silver_nugget",
-            () -> new Item(new Item.Properties()
-                    .rarity(Rarity.COMMON)
-            )));
-
-    public static final DeferredItem<Item> SILVER_PULVERIZED = addToItems(ITEMS.register("silver_pulverized",
-            () -> new Item(new Item.Properties()
-                    .rarity(Rarity.COMMON)
-            )));
-
-
-    //Red Silvarium
-
-    public static final DeferredItem<Item> RED_SILVARIUM_INGOT = addToItems(ITEMS.register("red_silvarium_ingot",
-            () -> new Item(new Item.Properties()
-                    .rarity(Rarity.UNCOMMON)
-            )));
-
-    public static final DeferredItem<Item> RED_SILVARIUM_NUGGET = addToItems(ITEMS.register("red_silvarium_nugget",
-            () -> new Item(new Item.Properties()
-                    .rarity(Rarity.UNCOMMON)
-            )));
-
-    public static final DeferredItem<Item> RED_SILVARIUM_AMALGAM = addToItems(ITEMS.register("red_silvarium_amalgam",
-            () -> new Item(new Item.Properties()
-                    .rarity(Rarity.UNCOMMON)
             )));
 
 
@@ -165,21 +181,42 @@ public class ModItems {
             )));
 
 
-    //Luminium
+    //Silver
 
-    public static final DeferredItem<Item> LUMINIUM_INGOT = addToItems(ITEMS.register("luminium_ingot",
+    public static final DeferredItem<Item> SILVER_INGOT = addToItems(ITEMS.register("silver_ingot",
             () -> new Item(new Item.Properties()
-                    .rarity(Rarity.EPIC)
+                    .rarity(Rarity.COMMON)
             )));
 
-    public static final DeferredItem<Item> LUMINIUM_NUGGET = addToItems(ITEMS.register("luminium_nugget",
+    public static final DeferredItem<Item> SILVER_NUGGET = addToItems(ITEMS.register("silver_nugget",
             () -> new Item(new Item.Properties()
-                    .rarity(Rarity.EPIC)
+                    .rarity(Rarity.COMMON)
             )));
 
-    public static final DeferredItem<Item> LUMINIUM_AMALGAM = addToItems(ITEMS.register("luminium_amalgam",
+    public static final DeferredItem<Item> SILVER_PULVERIZED = addToItems(ITEMS.register("silver_pulverized",
             () -> new Item(new Item.Properties()
-                    .rarity(Rarity.EPIC)
+                    .rarity(Rarity.COMMON)
+            )));
+
+    public static final  DeferredItem<Item> SILVER_RAW = addToItems(ITEMS.register("silver_raw",
+            () -> new Item(new Item.Properties()
+            )));
+
+    //Red Silvarium
+
+    public static final DeferredItem<Item> RED_SILVARIUM_INGOT = addToItems(ITEMS.register("red_silvarium_ingot",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.UNCOMMON)
+            )));
+
+    public static final DeferredItem<Item> RED_SILVARIUM_NUGGET = addToItems(ITEMS.register("red_silvarium_nugget",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.UNCOMMON)
+            )));
+
+    public static final DeferredItem<Item> RED_SILVARIUM_AMALGAM = addToItems(ITEMS.register("red_silvarium_amalgam",
+            () -> new Item(new Item.Properties()
+                    .rarity(Rarity.UNCOMMON)
             )));
 
 
@@ -198,34 +235,6 @@ public class ModItems {
     public static final DeferredItem<Item> RESONANT_PLATINARIUM_AMALGAM = addToItems(ITEMS.register("resonant_platinarium_amalgam",
             () -> new Item(new Item.Properties()
                     .rarity(Rarity.EPIC)
-            )));
-
-    //raw ore
-
-    public static final  DeferredItem<Item> NICKEL_RAW = addToItems(ITEMS.register("nickel_raw",
-            () -> new Item(new Item.Properties()
-            )));
-
-    public static final  DeferredItem<Item> SILVER_RAW = addToItems(ITEMS.register("silver_raw",
-            () -> new Item(new Item.Properties()
-            )));
-
-
-    //blends - amalgams
-
-    public static final DeferredItem<Item> CERNICIUM_AMALGAM = addToItems(ITEMS.register("cernicium_amalgam",
-            () -> new Item(new Item.Properties()
-                    .rarity(Rarity.UNCOMMON)
-            )));
-
-    public static final DeferredItem<Item> PLATINUM_HYDRODISULFIDE = addToItems(ITEMS.register("platinum_hydrodisulfide",
-            () -> new Item(new Item.Properties()
-                    .rarity(Rarity.RARE)
-            )));
-
-    public static final DeferredItem<Item> GLOWVARIUM_AMALGAM = addToItems(ITEMS.register("glowvarium_amalgam",
-            () -> new Item(new Item.Properties()
-                    .rarity(Rarity.RARE)
             )));
 
 
