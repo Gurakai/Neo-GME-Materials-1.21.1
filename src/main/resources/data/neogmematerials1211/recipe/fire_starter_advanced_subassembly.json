@@ -13,7 +13,8 @@
       "item":"minecraft:flint_and_steel"
     }
   },
-
-    "id": "neogmematerials1211:fire_starter_advanced_subassembly"
+  "result": {
+    "id": "neogmematerials1211:fire_starter_advanced_subassembly",
+    "count": 1
   }
 }

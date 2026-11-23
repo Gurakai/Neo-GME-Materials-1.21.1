@@ -1,6 +1,7 @@
 package net.gurakai.neogmematerials1211;
 
 import net.gurakai.neogmematerials1211.block.ModBlocks;
+import net.gurakai.neogmematerials1211.item.ModArmor;
 import net.gurakai.neogmematerials1211.item.ModCreativeTabs;
 import net.gurakai.neogmematerials1211.item.ModItems;
 import net.gurakai.neogmematerials1211.item.ModTools;
@@ -57,6 +58,7 @@ public class NeoGMEMaterials {
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
         ModTools.register(modEventBus);
+        ModArmor.register(modEventBus);
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
