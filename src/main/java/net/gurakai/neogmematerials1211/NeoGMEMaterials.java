@@ -1,10 +1,7 @@
 package net.gurakai.neogmematerials1211;
 
 import net.gurakai.neogmematerials1211.block.ModBlocks;
-import net.gurakai.neogmematerials1211.item.ModArmor;
-import net.gurakai.neogmematerials1211.item.ModCreativeTabs;
-import net.gurakai.neogmematerials1211.item.ModItems;
-import net.gurakai.neogmematerials1211.item.ModTools;
+import net.gurakai.neogmematerials1211.item.*;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -59,6 +56,8 @@ public class NeoGMEMaterials {
         ModBlocks.register(modEventBus);
         ModTools.register(modEventBus);
         ModArmor.register(modEventBus);
+        ModFuels.register(modEventBus);
+        ModWeapons.register(modEventBus);
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 

@@ -1,0 +1,10 @@
+{
+  "values": {
+    "neogmematerials1211:bluefire": {
+      "burn_time": 1600
+    },
+    "neogmematerials1211:starlight_ashes": {
+      "burn_time": 16000
+    }
+  }
+}

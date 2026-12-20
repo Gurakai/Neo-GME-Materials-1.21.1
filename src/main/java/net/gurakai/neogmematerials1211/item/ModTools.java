@@ -21,11 +21,6 @@ public class ModTools {
                     .durability(32)
             )));
 
-
-    //Bows
-
-    //Swords
-
     //Shovels
 
     //PickAxes

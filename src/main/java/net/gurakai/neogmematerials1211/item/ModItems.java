@@ -2,10 +2,6 @@ package net.gurakai.neogmematerials1211.item;
 
 import net.gurakai.neogmematerials1211.NeoGMEMaterials;
 import net.gurakai.neogmematerials1211.block.ModBlocks;
-import net.gurakai.neogmematerials1211.item.custom.ChiselItem;
-import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
@@ -63,11 +59,7 @@ public class ModItems {
 
     public static final DeferredItem<Item> GURALLOY_APPLE = addToItems(ITEMS.register("guralloy_apple",
             () -> new Item(new Item.Properties()
-                    .food(new FoodProperties.Builder()
-                            .nutrition(5)
-                            .saturationModifier(0.2f)
-                            .effect(() -> new MobEffectInstance(MobEffects.ABSORPTION, 2400, 3), 1f)
-                            .build())
+                    .food(ModFoodProperties.GURALLOY_APPLE_PROPERTIES)
                     .rarity(Rarity.RARE)
             )));
 
@@ -78,12 +70,7 @@ public class ModItems {
             () -> new BlockItem(ModBlocks.THE_RAREST_STEAK_BLOCK.get(),
                     new Item.Properties()
                             .rarity(Rarity.RARE)
-                            .food(new FoodProperties.Builder()
-                                    .nutrition(20)
-                                    .saturationModifier(10f)
-                                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION,200, 0),0.2f)
-                                    .effect(() -> new MobEffectInstance(MobEffects.HUNGER, 100,2),0.05f)
-                                    .build())
+                            .food(ModFoodProperties.THE_RAREST_STEAK_PROPERTIES)
             )));
 
 
@@ -236,6 +223,7 @@ public class ModItems {
             () -> new Item(new Item.Properties()
                     .rarity(Rarity.EPIC)
             )));
+
 
 
     public static void register(IEventBus eventBus) {

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DCD",
+    "BAB",
+    "DCD"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:dragon_breath"
+    },
+    "B": {
+      "tag": "neogmematerials1211:guralloy_nugget"
+    },
+    "C": {
+      "item": "neogmematerials1211:glowvarium_nugget"
+    },
+    "D": {
+      "item": "neogmematerials1211:stardust_ashes"
+    }
+  },
+  "result": {
+    "id": "neogmematerials1211:magic_infuser"
+  }
+}
